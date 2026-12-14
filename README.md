@@ -1,10 +1,10 @@
 # Heroes — алгоритмы боя
 
-В `src/programs` находятся четыре реализации интерфейсов учебной библиотеки Heroes. Для сборки нужен JDK 17 или новее. Возьмите `heroes_task_lib-1.0-SNAPSHOT.jar` из архива заготовки в ЛМС и поместите в каталог `libs/`.
+В корне репозитория находятся четыре реализации интерфейсов учебной библиотеки Heroes. Для сборки нужен JDK 17 или новее. Возьмите `heroes_task_lib-1.0-SNAPSHOT.jar` из архива заготовки в ЛМС и поместите в каталог `libs/`.
 
 ```sh
 mkdir -p build/classes
-javac --release 17 -cp 'libs/*' -d build/classes src/programs/*.java
+javac --release 17 -cp 'libs/*' -d build/classes *.java
 jar --create --file heroes-task.jar -C build/classes .
 ```
 
